@@ -12,8 +12,8 @@ int buttonState = 1;
 const int trigPin1 = 27;
 const int echoPin1 = 14;
 
-const String alertNumber = "+9199756174xx";
-const String rescueNumber = "+9199756174xx";
+const String alertNumber = "+91xxxxxxxxxx";
+const String rescueNumber = "+91xxxxxxxxxx";
 
 unsigned long startMillis;
 unsigned long currentMillis;
