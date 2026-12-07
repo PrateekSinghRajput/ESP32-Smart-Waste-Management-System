@@ -6,22 +6,22 @@
 #include <Preferences.h>
 
 // ===================== USER CONFIGURATION =====================
-const char* WIFI_SSID      = "Prateek";                  // Mobile hotspot SSID (2.4 GHz)
-const char* WIFI_PASS      = "justdoelectronics12345"; // Mobile hotspot password
-const String DEFAULT_PHONE = "+91xxxxxxxxxx";            // Used only if NVS is empty
+const char* WIFI_SSID      = "Prateek";                 
+const char* WIFI_PASS      = "justdoelectronics12345"; 
+const String DEFAULT_PHONE = "+91xxxxxxxxxx";        
 
-const double DEMO_LAT      = 18.629800; // Fallback latitude when GPS has no fix
-const double DEMO_LON      = 73.799700; // Fallback longitude when GPS has no fix
+const double DEMO_LAT      = 18.629800; 
+const double DEMO_LON      = 73.799700; 
 
 // Sensor Polarity & Calibration Constants
-const int   IR_ACTIVE_STATE = LOW;  // Standard FC-51 IR is LOW when blocked (change to HIGH if inverted)
-const float BIN_HEIGHT_CM   = 30.0; // Total height from sensor to bottom of empty bin
-const float FULL_OFFSET_CM  = 5.0;  // Distance from sensor when bin is 100% full
-const int   GAS_THRESHOLD   = 3500; // 0-4095 ADC scale
+const int   IR_ACTIVE_STATE = LOW;  
+const float BIN_HEIGHT_CM   = 30.0; 
+const float FULL_OFFSET_CM  = 5.0;  
+const int   GAS_THRESHOLD   = 3500; 
 // ==============================================================
 
 // LCD, GPS, WebServer & NVS Objects
-LiquidCrystal_I2C lcd(0x27, 16, 2); // Change 0x27 to 0x3F if screen stays blank
+LiquidCrystal_I2C lcd(0x27, 16, 2); 
 TinyGPSPlus gps;
 WebServer server(80);
 Preferences prefs;
@@ -30,13 +30,13 @@ Preferences prefs;
 const int TRIG_PIN = 26;
 const int ECHO_PIN = 25;
 const int IR_PIN   = 14;
-const int GAS_PIN  = 34; // ADC1 pin (safe to use with Wi-Fi)
+const int GAS_PIN  = 34; 
 
 // UART Pin Definitions
-const int GSM_RX_PIN = 16; // ESP32 RX2 -> Connect to SIM800L TX
-const int GSM_TX_PIN = 17; // ESP32 TX2 -> Connect to SIM800L RX
-const int GPS_RX_PIN = 4;  // ESP32 Serial1 RX -> Connect to GPS TX
-const int GPS_TX_PIN = 5;  // ESP32 Serial1 TX -> Connect to GPS RX
+const int GSM_RX_PIN = 16; 
+const int GSM_TX_PIN = 17; 
+const int GPS_RX_PIN = 4;  
+const int GPS_TX_PIN = 5;  
 
 // Live System State
 String phoneNumber        = DEFAULT_PHONE;
@@ -67,11 +67,11 @@ unsigned long lastSmsAttempt   = 0;
 unsigned long lastSensorRead   = 0;
 unsigned long lastGsmCheck     = 0;
 
-const unsigned long IR_HOLD_MS         = 300;   // IR must stay blocked 0.3s to trigger SMS
-const unsigned long RESET_DELAY_MS     = 3000;  // IR must stay clear 3s to re-arm SMS
-const unsigned long SMS_RETRY_COOLDOWN = 15000; // Wait 15s before retrying a failed SMS
-const unsigned long SENSOR_INTERVAL    = 400;   // Ultrasonic/Gas/LCD refresh interval
-const unsigned long GSM_CHECK_INTERVAL = 10000; // Poll SIM800L signal every 10s
+const unsigned long IR_HOLD_MS         = 300;   
+const unsigned long RESET_DELAY_MS     = 3000;  
+const unsigned long SMS_RETRY_COOLDOWN = 15000; 
+const unsigned long SENSOR_INTERVAL    = 400;  
+const unsigned long GSM_CHECK_INTERVAL = 10000;
 
 // ===================== MODERN GAUGE WEB GUI =====================
 const char INDEX_HTML[] PROGMEM = R"rawliteral(
