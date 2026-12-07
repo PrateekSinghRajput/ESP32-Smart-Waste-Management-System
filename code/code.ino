@@ -7,8 +7,8 @@
 
 // ===================== USER CONFIGURATION =====================
 const char* WIFI_SSID      = "Prateek";                  // Mobile hotspot SSID (2.4 GHz)
-const char* WIFI_PASS      = "justdoelectronics@#12345"; // Mobile hotspot password
-const String DEFAULT_PHONE = "+919975617490";            // Used only if NVS is empty
+const char* WIFI_PASS      = "justdoelectronics12345"; // Mobile hotspot password
+const String DEFAULT_PHONE = "+91xxxxxxxxxx";            // Used only if NVS is empty
 
 const double DEMO_LAT      = 18.629800; // Fallback latitude when GPS has no fix
 const double DEMO_LON      = 73.799700; // Fallback longitude when GPS has no fix
